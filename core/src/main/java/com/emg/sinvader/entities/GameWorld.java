@@ -41,6 +41,7 @@ public class GameWorld {
     private final Array<Explosion> elist = new Array<>();
     private boolean isGameOver;
 
+
     public GameWorld(GameScreen gameScreen) {
 
         this.gameScreen = gameScreen;
@@ -65,6 +66,10 @@ public class GameWorld {
         reset();
     }
 
+    public Ship getShip() {
+        return ship;
+    }
+
     /**
      * Render world
      */
@@ -82,11 +87,18 @@ public class GameWorld {
                 spawnExplosion(alien.getX(), alien.getY(), alien.getColor());
             }
             if (alien.isDead()) alien.reset();
-
-            // Le vaisseau touche l'alien (une seule fois par partie)
+            
+            // Le vaisseau touche l'alien : il perd 1 HP
             if (!isGameOver && ship.collidesWith(alien)) {
-                spawnExplosion(ship.getX(), ship.getY(), null);
-                gameOver();
+                ship.takeDamage(1);
+                spawnExplosion(alien.getX(), alien.getY(), alien.getColor());
+                alien.reset();                     
+                SoundHelper.getInstance().playHit();
+
+                if (ship.isDead()) {
+                    spawnExplosion(ship.getX(), ship.getY(), null);
+                    gameOver();
+                }
             }
         }
 

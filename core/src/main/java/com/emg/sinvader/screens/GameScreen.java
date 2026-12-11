@@ -9,6 +9,7 @@ import com.emg.sinvader.entities.GameWorld;
 import com.emg.sinvader.SpaceInvader;
 import com.emg.sinvader.Constants;
 import com.emg.sinvader.SpaceInvaderAssetManager;
+import com.emg.sinvader.ui.HealthBar;
 
 /**
  * First screen of the application. Displayed after the application is created.
@@ -21,6 +22,7 @@ public class GameScreen implements Screen {
     private final BackgroundHelper backgroundHelper;
     public TextureAtlas atlas;
     public GameWorld gameworld;
+    public HealthBar healthBar;
 
 
     public GameScreen(SpaceInvader game) {
@@ -35,6 +37,7 @@ public class GameScreen implements Screen {
 
         //init game world
         gameworld = new GameWorld(this);
+        healthBar = new HealthBar(atlas);
     }
 
     @Override
@@ -59,6 +62,8 @@ public class GameScreen implements Screen {
         backgroundHelper.render(delta);
         // Render game world
         gameworld.render(batch, delta);
+        // HUD : barre de HP par-dessus le jeu
+        healthBar.render(batch, gameworld.getShip().getHP(), Constants.SHIP_HP_MAX);
         batch.end();
 
         // Render stage with actors

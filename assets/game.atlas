@@ -20,21 +20,35 @@ Alien
   index: 1
 Bullet
   rotate: false
-  xy: 20, 46
+  xy: 424, 118
   size: 8, 8
   orig: 8, 8
   offset: 0, 0
   index: -1
+Heart
+  rotate: false
+  xy: 2, 20
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+HeartEmpty
+  rotate: false
+  xy: 2, 2
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
 Particle
   rotate: false
-  xy: 406, 100
+  xy: 20, 28
   size: 8, 8
   orig: 8, 8
   offset: 0, 0
   index: 0
 Particle
   rotate: false
-  xy: 424, 118
+  xy: 38, 46
   size: 8, 8
   orig: 8, 8
   offset: 0, 0
@@ -55,21 +69,21 @@ PlayBtnDown
   index: -1
 Spaceship
   rotate: false
-  xy: 2, 20
+  xy: 20, 38
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
   index: 0
 Spaceship
   rotate: false
-  xy: 2, 2
+  xy: 406, 92
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
   index: 1
 Star
   rotate: false
-  xy: 20, 36
+  xy: 406, 82
   size: 8, 8
   orig: 8, 8
   offset: 0, 0

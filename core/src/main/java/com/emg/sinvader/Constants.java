@@ -18,6 +18,7 @@ public class Constants {
     // ship settings
     public static final float SHIP_SIZE = 1f;
     public static final float SHIP_SPEED = 10f;
+    public static final int SHIP_HP_MAX = 5;
 
     // bullet speed
     public static final float BULLET_SPEED = 25f;
@@ -35,4 +36,9 @@ public class Constants {
     public static final float PARTICLE_RADIUS = 5f;
     public static final float PARTICLE_SPEED = 2f;
     public static final float PARTICLE_SIZE = 0.4f;
+
+    // health bar
+    public static final float HEART_SIZE = 0.5f;   // taille d'un cœur (unités du monde)
+    public static final float HEART_SPACING = 0.1f;      // espace entre deux cœurs
+    public static final float HEART_BAR_MARGIN = 0.2f;
 }

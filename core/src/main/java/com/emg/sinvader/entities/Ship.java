@@ -21,6 +21,7 @@ public class Ship extends Entity {
 
     private final GameWorld world;
     private float tx, ty;   // position cible
+    private int HP = Constants.SHIP_HP_MAX;
 
     /** Pool de balles : on recycle les balles au lieu d'en recréer */
     private final Pool<Bullet> bpool = new Pool<>() {
@@ -32,7 +33,7 @@ public class Ship extends Entity {
     private final Array<Bullet> bulletList = new Array<>();
     private final Rectangle bulletBound = new Rectangle();
     private final AtlasRegion bulletTex;
-
+    
     public Ship(GameWorld world, TextureAtlas atlas) {
         super(new Animation<>(1 / 6f, atlas.findRegions("Spaceship"), PlayMode.LOOP), Constants.SHIP_SIZE);
         this.world = world;
@@ -96,6 +97,19 @@ public class Ship extends Entity {
         }
         return false;
     }
+    
+    public int getHP() {
+        return HP;
+    }
+
+    public void takeDamage(int damage) {
+        HP -= damage;
+        if (HP < 0) HP = 0;
+    }
+
+    public boolean isDead() {
+        return HP <= 0;
+    }
 
     public void moveLeft() {
         tx -= 1;
@@ -127,6 +141,7 @@ public class Ship extends Entity {
         y = 1;
         tx = x;
         ty = y;
+        HP = Constants.SHIP_HP_MAX;
         updateBound();
     }
 
