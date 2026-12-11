@@ -50,7 +50,6 @@ public class HomeScreen implements Screen {
     private void buildUi() {
 
         // Game title
-//        gameTitle = new Image(atlas.findRegion("GameTitle"));
         gameTitle = new Image(new Texture(Gdx.files.internal("GameTitle.png")));
         titleWidth = game.getViewport().getScreenWidth() * 0.95f;
         titleHeight = titleWidth * gameTitle.getHeight() / gameTitle.getWidth();
@@ -84,6 +83,7 @@ public class HomeScreen implements Screen {
     public void show() {
 
         stage.clear();
+        Gdx.input.setInputProcessor(game.getInputMuliplexer());
 
         // Game title
         stage.addActor(gameTitle);

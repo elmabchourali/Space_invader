@@ -1,6 +1,6 @@
 
 game.png
-size: 512, 128
+size: 2048, 128
 format: RGBA8888
 filter: MipMapLinearLinear, Linear
 repeat: none
@@ -13,14 +13,14 @@ Alien
   index: 0
 Alien
   rotate: false
-  xy: 406, 110
+  xy: 1214, 110
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
   index: 1
 Bullet
   rotate: false
-  xy: 424, 118
+  xy: 1232, 118
   size: 8, 8
   orig: 8, 8
   offset: 0, 0
@@ -39,6 +39,20 @@ HeartEmpty
   orig: 16, 16
   offset: 0, 0
   index: -1
+MenuBtn
+  rotate: false
+  xy: 2, 56
+  size: 200, 70
+  orig: 200, 70
+  offset: 0, 0
+  index: -1
+MenuBtnDown
+  rotate: false
+  xy: 204, 56
+  size: 200, 70
+  orig: 200, 70
+  offset: 0, 0
+  index: -1
 Particle
   rotate: false
   xy: 20, 28
@@ -55,14 +69,28 @@ Particle
   index: 1
 PlayBtn
   rotate: false
-  xy: 2, 56
+  xy: 406, 56
   size: 200, 70
   orig: 200, 70
   offset: 0, 0
   index: -1
 PlayBtnDown
   rotate: false
-  xy: 204, 56
+  xy: 608, 56
+  size: 200, 70
+  orig: 200, 70
+  offset: 0, 0
+  index: -1
+RestartBtn
+  rotate: false
+  xy: 810, 56
+  size: 200, 70
+  orig: 200, 70
+  offset: 0, 0
+  index: -1
+RestartBtnDown
+  rotate: false
+  xy: 1012, 56
   size: 200, 70
   orig: 200, 70
   offset: 0, 0
@@ -76,14 +104,14 @@ Spaceship
   index: 0
 Spaceship
   rotate: false
-  xy: 406, 92
+  xy: 1214, 92
   size: 16, 16
   orig: 16, 16
   offset: 0, 0
   index: 1
 Star
   rotate: false
-  xy: 406, 82
+  xy: 1214, 82
   size: 8, 8
   orig: 8, 8
   offset: 0, 0

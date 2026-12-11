@@ -4,6 +4,7 @@ import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 
+
 /**
  * GameConfig contains configurable game data such as stage level data and gameplay parameters
  */

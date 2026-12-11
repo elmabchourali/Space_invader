@@ -40,12 +40,19 @@ public class GameScreen implements Screen {
         healthBar = new HealthBar(atlas);
     }
 
+    public SpaceInvader getGame() {
+        return game;
+    }
+
     @Override
     public void show() {
 
         // Cleanup stage actors from previous screens
         stage.clear();
-
+        // Nouvelle partie à chaque fois qu'on arrive sur cet écran (PLAY ou RESTART)
+        gameworld.reset();
+        // Le clavier contrôle le vaisseau
+        gameworld.enableInput();
         SpaceInvaderAssetManager assetManager = (SpaceInvaderAssetManager) game.getAssetManager();
         assetManager.playBackgroundMusic();
     }

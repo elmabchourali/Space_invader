@@ -62,7 +62,7 @@ public class GameWorld {
         // Explosions
         particleAnim = new Animation<>(1 / 3f, atlas.findRegions("Particle"), PlayMode.NORMAL);
 
-        initInputHandler();
+    
         reset();
     }
 
@@ -130,7 +130,7 @@ public class GameWorld {
         Timer.schedule(new Timer.Task() {
             @Override
             public void run() {
-                reset();
+                gameScreen.getGame().setGameOverScreen();
             }
         }, 1);
     }
@@ -147,7 +147,7 @@ public class GameWorld {
         elist.clear();
     }
 
-    private void initInputHandler() {
+    public void enableInput() {
 
         Gdx.input.setInputProcessor(new InputAdapter() {
 

@@ -15,6 +15,7 @@ import com.badlogic.gdx.utils.viewport.Viewport;
 import com.emg.sinvader.screens.GameScreen;
 import com.emg.sinvader.screens.HomeScreen;
 import com.emg.sinvader.screens.LoadingScreen;
+import com.emg.sinvader.screens.GameOverScreen;
 
 public class SpaceInvader extends Game {
 
@@ -32,6 +33,7 @@ public class SpaceInvader extends Game {
     private LoadingScreen loadingScreen;
     private GameScreen gameScreen;
     private InputMultiplexer inputMultiplexer;
+    private GameOverScreen gameOverScreen;
 
     // Scene 2d objects
     private Stage stage;
@@ -160,7 +162,15 @@ public class SpaceInvader extends Game {
             gameScreen = new GameScreen(this);
         setScreen(gameScreen);
     }
+        /**
+     * Set the current screen to game over screen
+     */
+    public void setGameOverScreen() {
 
+        if (gameOverScreen == null)
+            gameOverScreen = new GameOverScreen(this);
+        setScreen(gameOverScreen);
+    }
     public SpriteBatch getSpriteBatch() {
         return batch;
     }
