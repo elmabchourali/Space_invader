@@ -26,6 +26,7 @@ public class SpaceInvaderAssetManager extends AssetManager {
     public void playBackgroundMusic() {
         if (backgroundMusic == null) {
             backgroundMusic = get("sounds/ThroughSpace.mp3", Music.class);
+            backgroundMusic.setLooping(true);  
         }
         if (!backgroundMusic.isPlaying()) {
             backgroundMusic.play();
